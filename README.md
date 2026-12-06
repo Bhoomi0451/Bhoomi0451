@@ -96,7 +96,7 @@ A competitive coding platform where two developers go head-to-head in real-time 
   <a href="https://github.com/Bhoomi0451/prompt-pirates">
     <img src="https://img.shields.io/badge/Source%20Code-View%20Repository-5D4638?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://github.com/Bhoomi0451/code-armada">
+  <a href="https://prompt-pirates-1.onrender.com/">
     <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-8A6E5D?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
@@ -121,7 +121,7 @@ A platform designed to help users connect, collaborate and learn through skill-b
   <a href="https://github.com/AkhilGarg28/SkillSync">
     <img src="https://img.shields.io/badge/Source%20Code-View%20Repository-5D4638?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://github.com/AkhilGarg28/SkillSync">
+  <a href="https://skill-sync-chi-three.vercel.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-8A6E5D?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
